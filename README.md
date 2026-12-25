@@ -1,5 +1,3 @@
-{
-}
 # Jewelry Donation Checklist – JewelryCycle
 
 A free Chrome extension that helps users organize unwanted
