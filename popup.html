@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jewelry Donation Checklist – JewelryCycle</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main>
+<header><div class="brand"><img src="icons/icon48.png" alt="" width="32" height="32"><span>Jewelry Donation Checklist</span></div><h1>Give your jewelry<br> a second life.</h1><p>Plan your jewelry donation, organize unwanted pieces and discover where to donate jewelry.</p></header>
+<section class="stats" aria-label="Inventory summary"><div><strong id="total">0</strong><span>Pieces</span></div><div><strong id="types">0</strong><span>Item types</span></div><div><strong id="progress">0/3</strong><span>Steps done</span></div></section>
+<section class="panel"><h2>Add your jewelry</h2>
+<form id="add">
+<div class="pair"><label>Item type<select id="type"><option>Rings</option><option>Necklaces</option><option>Bracelets</option><option>Earrings</option><option>Watches</option><option>Brooches / pins</option><option>Pendants / charms</option><option>Other jewelry</option></select></label><label>Condition<select id="condition"><option>Wearable</option><option>Needs repair</option><option>Broken / incomplete</option><option>Unsure</option></select></label></div>
+<div class="pair qty"><label>Quantity<input id="quantity" type="number" min="1" max="999" value="1" required></label><button class="primary" type="submit">Add to list</button></div>
+</form>
+<p id="message" role="status"></p><ul id="items" aria-label="Your inventory"></ul>
+</section>
+<section class="panel"><h2>Before you donate</h2><p class="hint">Check your chosen program's current instructions.</p>
+<label class="check"><input type="checkbox" data-step="review"> Review accepted jewelry and item conditions.</label>
+<label class="check"><input type="checkbox" data-step="pack"> Secure loose pieces and pack items as instructed.</label>
+<label class="check"><input type="checkbox" data-step="shipping"> Confirm mailing or drop-off arrangements.</label>
+</section>
+<div class="actions"><button id="export" type="button" class="secondary">Save checklist (.txt)</button><button id="clear" type="button" class="secondary danger">Clear all</button></div>
+<footer><a href="https://jewelrycycle.org/donate" target="_blank" rel="noopener noreferrer">Where to Donate Jewelry ↗</a><p>By JewelryCycle · Stored only on this device.<br>No sign-in or tracking. Eligibility varies by program.</p></footer>
+</main><script src="popup.js"></script></body></html>
